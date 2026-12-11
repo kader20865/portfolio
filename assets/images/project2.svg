@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="termGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#030712" />
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal Window Background -->
+  <rect width="600" height="360" rx="16" fill="url(#termGrad)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Terminal Header -->
+  <rect width="600" height="42" rx="16" fill="#111827"/>
+  <rect y="30" width="600" height="12" fill="#111827"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <text x="300" y="26" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">kader@dev-box: ~/minishell (bash / C)</text>
+
+  <!-- Terminal Body Lines -->
+  <g font-family="'Courier New', Courier, monospace" font-size="13">
+    <!-- Line 1 -->
+    <text x="25" y="75" fill="#38bdf8">kader@archlinux</text>
+    <text x="145" y="75" fill="#e2e8f0">:</text>
+    <text x="155" y="75" fill="#a855f7">~/minishell$</text>
+    <text x="255" y="75" fill="#f8fafc">gcc -Wall -Wextra *.c -o mysh</text>
+
+    <!-- Line 2 -->
+    <text x="25" y="105" fill="#38bdf8">kader@archlinux</text>
+    <text x="145" y="105" fill="#e2e8f0">:</text>
+    <text x="155" y="105" fill="#a855f7">~/minishell$</text>
+    <text x="255" y="105" fill="#34d399">./mysh</text>
+
+    <!-- Shell prompt -->
+    <text x="25" y="140" fill="#f59e0b">[$&gt;]</text>
+    <text x="65" y="140" fill="#f8fafc">ls -la | grep "\.c" | wc -l</text>
+    <text x="25" y="165" fill="#94a3b8">18</text>
+
+    <!-- Next command -->
+    <text x="25" y="200" fill="#f59e0b">[$&gt;]</text>
+    <text x="65" y="200" fill="#f8fafc">echo "Testing pipes, redirects &amp; builtins..."</text>
+    <text x="25" y="225" fill="#38bdf8">Testing pipes, redirects &amp; builtins...</text>
+
+    <!-- Next command -->
+    <text x="25" y="260" fill="#f59e0b">[$&gt;]</text>
+    <text x="65" y="260" fill="#f8fafc">cat /etc/os-release &gt; output.log &amp;&amp; env | head -n 2</text>
+    <text x="25" y="285" fill="#94a3b8">USER=kader</text>
+    <text x="25" y="305" fill="#94a3b8">SHELL=/bin/mysh</text>
+
+    <!-- Blinking cursor -->
+    <text x="25" y="335" fill="#f59e0b">[$&gt;]</text>
+    <rect x="68" y="322" width="10" height="16" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

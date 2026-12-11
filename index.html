@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Kader Mayaba, étudiant développeur en informatique.">
+  <title>Kader Mayaba | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="logo" href="#accueil">Kader<span>.</span></a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="accueil">
+      <div class="hero-copy">
+        <p class="intro">Étudiant en informatique</p>
+        <h1>Bonjour, je suis <span>Kader Mayaba</span>.</h1>
+        <p class="hero-text">
+          Je suis passionné par le développement informatique et j'aime créer des
+          applications simples, utiles et faciles à utiliser.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projets">Voir mes projets</a>
+          <a class="button button-secondary" href="#contact">Me contacter</a>
+        </div>
+      </div>
+
+      <div class="profile">
+        <img src="assets/images/Kader 15102026_015340.JPG.jpeg" alt="Photo de Kader Mayaba">
+      </div>
+    </section>
+
+    <section class="section container" id="apropos">
+      <h2>À propos</h2>
+      <div class="about-card">
+        <p>
+          Étudiant à <strong>Epitech</strong>, je développe mes compétences en
+          programmation à travers des projets pratiques. J'aime comprendre les
+          problèmes, trouver une solution logique et améliorer mon code.
+        </p>
+        <p>
+          Actuellement, je travaille principalement avec le langage C, JavaScript,
+          HTML et CSS. Je suis motivé, autonome et ouvert aux nouvelles
+          opportunités.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container" id="competences">
+      <h2>Compétences</h2>
+      <div class="skills-grid">
+        <article class="card">
+          <h3>Développement web</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </article>
+        <article class="card">
+          <h3>Programmation</h3>
+          <p>C, Python, algorithmes</p>
+        </article>
+        <article class="card">
+          <h3>Outils</h3>
+          <p>Git, Linux, VS Code</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="projets">
+      <h2>Mes projets</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="assets/images/project1.svg" alt="Aperçu du projet EpyTodo">
+          <div class="project-content">
+            <p class="project-type">Application web</p>
+            <h3>EpyTodo</h3>
+            <p>API de gestion de tâches réalisée avec TypeScript, Node.js et MySQL.</p>
+            <p class="tags">TypeScript · Node.js · MySQL</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/project2.svg" alt="Aperçu du projet Minishell">
+          <div class="project-content">
+            <p class="project-type">Projet système</p>
+            <h3>Minishell</h3>
+            <p>Interpréteur de commandes inspiré d'un shell Unix, écrit en langage C.</p>
+            <p class="tags">C · UNIX · Bash</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/images/project4.svg" alt="Aperçu du portfolio">
+          <div class="project-content">
+            <p class="project-type">Site web</p>
+            <h3>Portfolio</h3>
+            <p>Mon portfolio personnel réalisé avec HTML, CSS et JavaScript.</p>
+            <p class="tags">HTML · CSS · JavaScript</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact container" id="contact">
+      <h2>Me contacter</h2>
+      <p>Une opportunité, un projet ou une question ? Écrivez-moi.</p>
+      <div class="contact-actions">
+        <a
+          class="button button-primary"
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=tresor.mayaba%40epitech.eu"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Écrire avec Gmail</a>
+        <button class="button button-secondary" id="copy-email" type="button">Copier l’adresse email</button>
+      </div>
+      <p class="contact-email">
+        Ou écrivez directement à <a href="mailto:tresor.mayaba@epitech.eu">tresor.mayaba@epitech.eu</a>
+      </p>
+      <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Kader Mayaba</p>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

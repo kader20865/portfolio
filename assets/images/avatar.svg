@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8c291" />
+      <stop offset="100%" stop-color="#e17055" />
+    </linearGradient>
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background circle with glow -->
+  <circle cx="200" cy="200" r="180" fill="url(#bgGrad)" opacity="0.15" filter="url(#glow)"/>
+  <circle cx="200" cy="200" r="170" fill="#0f172a" stroke="url(#bgGrad)" stroke-width="4"/>
+
+  <!-- Tech code background lines -->
+  <g opacity="0.2" fill="#38bdf8" font-family="monospace" font-size="12">
+    <text x="50" y="90">&lt;developer&gt;</text>
+    <text x="260" y="110">const kader = true;</text>
+    <text x="60" y="310">npm run build</text>
+    <text x="250" y="320">&lt;/coder&gt;</text>
+  </g>
+
+  <!-- Hoodie / Body -->
+  <path d="M90 370 C90 280 140 260 200 260 C260 260 310 280 310 370 Z" fill="url(#hoodieGrad)" stroke="#38bdf8" stroke-width="2"/>
+  
+  <!-- Hoodie inner fold & strings -->
+  <path d="M165 260 L200 310 L235 260" fill="none" stroke="#334155" stroke-width="3"/>
+  <circle cx="200" cy="295" r="4" fill="#38bdf8"/>
+  <line x1="185" y1="310" x2="185" y2="345" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="215" y1="310" x2="215" y2="345" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Neck -->
+  <rect x="175" y="210" width="50" height="60" rx="8" fill="#d0885c"/>
+
+  <!-- Face -->
+  <ellipse cx="200" cy="180" rx="65" ry="75" fill="#f1a980"/>
+
+  <!-- Hair / Beanie -->
+  <path d="M135 170 C135 105 160 95 200 95 C240 95 265 105 265 170 C250 140 230 135 200 135 C170 135 150 140 135 170 Z" fill="#0f172a"/>
+
+  <!-- Ears -->
+  <ellipse cx="135" cy="180" rx="9" ry="14" fill="#e2946c"/>
+  <ellipse cx="265" cy="180" rx="9" ry="14" fill="#e2946c"/>
+
+  <!-- Modern Glasses -->
+  <rect x="150" y="160" width="38" height="26" rx="7" fill="rgba(15, 23, 42, 0.75)" stroke="#38bdf8" stroke-width="3"/>
+  <rect x="212" y="160" width="38" height="26" rx="7" fill="rgba(15, 23, 42, 0.75)" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="188" y1="172" x2="212" y2="172" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="135" y1="170" x2="150" y2="170" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="250" y1="170" x2="265" y2="170" stroke="#38bdf8" stroke-width="2"/>
+
+  <!-- Eyeballs behind glasses -->
+  <circle cx="169" cy="173" r="4" fill="#ffffff"/>
+  <circle cx="231" cy="173" r="4" fill="#ffffff"/>
+
+  <!-- Nose -->
+  <path d="M196 188 Q200 197 205 197" fill="none" stroke="#d0885c" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Smile -->
+  <path d="M185 215 Q200 228 215 215" fill="none" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Headphones -->
+  <path d="M125 180 A75 75 0 0 1 275 180" fill="none" stroke="#6366f1" stroke-width="8" stroke-linecap="round"/>
+  <rect x="120" y="165" width="12" height="35" rx="6" fill="#4f46e5"/>
+  <rect x="268" y="165" width="12" height="35" rx="6" fill="#4f46e5"/>
+</svg>
