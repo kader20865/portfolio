@@ -12,11 +12,11 @@ python3 -m http.server 8080
 
 Puis visiter [http://localhost:8080](http://localhost:8080).
 
-## Publier avec GitHub Pages
+## Publier automatiquement avec Netlify
 
-Après avoir envoyé les fichiers sur la branche `main` :
+1. Dans Netlify, choisir **Add new site** puis **Import an existing project**.
+2. Connecter GitHub et autoriser l'accès au dépôt `kader20865/portfolio`.
+3. Sélectionner la branche `main`. Aucun build n'est nécessaire pour ce site statique : le dossier de publication est `/`.
+4. Valider le déploiement.
 
-1. Ouvrir **Settings** dans le dépôt GitHub.
-2. Dans **Pages**, choisir **Deploy from a branch**.
-3. Sélectionner la branche `main` et le dossier `/ (root)`, puis cliquer sur **Save**.
-4. Attendre la publication. Le site sera disponible à l’adresse `https://mayabakader10-dotcom.github.io/portfolio/`.
+Ensuite, chaque `git push` sur `main` déclenchera automatiquement une nouvelle publication sur Netlify.

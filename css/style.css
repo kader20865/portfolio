@@ -242,13 +242,78 @@ img {
 
 .project-card {
   overflow: hidden;
+  transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-.project-card > img {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
-  border-bottom: 1px solid var(--border);
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.project-banner {
+  min-height: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 18px 22px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.project-web .project-banner {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+
+.project-system .project-banner {
+  background: linear-gradient(135deg, #087e8b, #164e63);
+}
+
+.project-portfolio .project-banner {
+  background: linear-gradient(135deg, #db6b38, #b83b5e);
+}
+
+.project-number {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+}
+
+.project-symbol {
+  align-self: center;
+  font-family: "Courier New", monospace;
+  font-size: 3.2rem;
+  font-weight: 800;
+  letter-spacing: -0.08em;
+}
+
+.project-card .project-content {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.project-content .tags {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.project-card .project-type {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #f0efff;
+}
+
+.project-system .project-type {
+  color: #087e8b !important;
+  background: #e8f7f7;
+}
+
+.project-portfolio .project-type {
+  color: #b83b5e !important;
+  background: #fff0f2;
 }
 
 .project-content {
